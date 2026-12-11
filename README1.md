@@ -81,39 +81,15 @@ Disfruto aprendiendo mediante la creación, la experimentación y la resolución
 <div align="left">
 
 <details open>
-<summary><h2>GitHub Stats</h2></summary>
-<br>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RYZEKAR&theme=radical" alt="GitHub Streak" />
-</p>
-
+<summary><h2>Featured Projects</h2></summary>
 <br>
 
 </div>
 
-<details open>
-<summary><h2>Featured Projects</h2></summary>
-<br>
-
 <!-- Ve agregando aquí tus proyectos a medida que los subas -->
 
-### Próximamente
-Mis proyectos de laboratorio, scripts y ejercicios estarán disponibles aquí pronto.
-
-[![Bandit Writeups](https://img.shields.io/badge/Bandit_Writeups-000000?style=for-the-badge&logo=data:image/svg%2bxml;base64,<logo_personalizado>)](https://github.com/RYZEKAR/bandit-writeups)
-
-
-## Currently Learning
-
-- TryHackMe (Pre Security, Cyber Security 101, Jr Penetration Tester)
-- Cisco Networking Studies
-- Cybersecurity Fundamentals
-- Docker & Containerization
-- Linux Administration
-- Python Studies
-- English for IT & Cybersecurity
-- CCNA Studies
+Próximamente
+Mis proyectos de laboratorio, scripts y ejercicios estarán disponibles aquí
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/TanZng/TanZng/master/assets/hollor_knight3.gif" width="200"/>
