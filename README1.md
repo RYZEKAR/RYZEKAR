@@ -84,15 +84,14 @@ Disfruto aprendiendo mediante la creación, la experimentación y la resolución
 <summary><h2>Featured Projects</h2></summary>
 <br>
 
-<!-- Ve agregando aquí tus proyectos a medida que los subas -->
-
 Próximamente
 Mis proyectos de laboratorio, scripts y ejercicios estarán disponibles aquí
 
 </div>
 
+<br><br><br><br><br>
 
-<p align="center">
+<p align="center">  
   <img src="https://raw.githubusercontent.com/TanZng/TanZng/master/assets/hollor_knight3.gif" width="200"/>
 </p>
 
