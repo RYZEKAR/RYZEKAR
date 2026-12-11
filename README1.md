@@ -21,10 +21,17 @@ Actualmente estoy ampliando mis habilidades mediante la práctica con TryHackMe,
 
 Disfruto aprendiendo mediante la creación, la experimentación y la resolución de desafíos técnicos en entornos de laboratorio. Mi objetivo es iniciar mi carrera en TI y ciberseguridad, obteniendo experiencia real y continuando desarrollando habilidades avanzadas en seguridad e infraestructura.
 
----
+<br>
+<br>
 
-## Skills <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width=32px>
+</div>
 
+<div align="left">
+
+<details open>
+<summary><h2>Skills <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width=32px></h2></summary>
+<br>
+  
 ### Operating Systems
 
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
@@ -67,27 +74,27 @@ Disfruto aprendiendo mediante la creación, la experimentación y la resolución
 ![PC Assembly](https://img.shields.io/badge/PC_Assembly-333333?style=for-the-badge&logo=raspberrypi&logoColor=white)
 ![Troubleshooting](https://img.shields.io/badge/Hardware_Troubleshooting-333333?style=for-the-badge&logo=tools&logoColor=white)
 
----
+</div>
 
-## GitHub Stats
+<br>
+
+<div align="left">
+
+<details open>
+<summary><h2>GitHub Stats</h2></summary>
+<br>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=RYZEKAR&theme=radical" alt="GitHub Streak" />
 </p>
 
----
+<br>
 
-## Certifications
+</div>
 
-[![INDOTEL Cybersecurity Intermediate](https://img.shields.io/badge/INDOTEL-Cybersecurity_Intermediate-0A3D91?style=for-the-badge&logo=shield&logoColor=white)](./certificates/Ciberseguridad_talento_digital.png)
-
-[![Fortinet NSE 1](https://img.shields.io/badge/Fortinet_NSE_1-Certified_in_Cybersecurity-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](./certificates/Fortinet_NSE_1_Certified_in_Cybersecurity.pdf)
-
-[![Fortinet NSE 2](https://img.shields.io/badge/Fortinet_NSE_2-Certified_in_Cybersecurity-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](./certificates/Fortinet_NSE_2_Certified_in_Cybersecurity.pdf)
-
----
-
-## Projects
+<details open>
+<summary><h2>Featured Projects</h2></summary>
+<br>
 
 <!-- Ve agregando aquí tus proyectos a medida que los subas -->
 
@@ -96,7 +103,6 @@ Mis proyectos de laboratorio, scripts y ejercicios estarán disponibles aquí pr
 
 [![Bandit Writeups](https://img.shields.io/badge/Bandit_Writeups-000000?style=for-the-badge&logo=data:image/svg%2bxml;base64,<logo_personalizado>)](https://github.com/RYZEKAR/bandit-writeups)
 
----
 
 ## Currently Learning
 
@@ -108,7 +114,6 @@ Mis proyectos de laboratorio, scripts y ejercicios estarán disponibles aquí pr
 - Python Studies
 - English for IT & Cybersecurity
 - CCNA Studies
----
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/TanZng/TanZng/master/assets/hollor_knight3.gif" width="200"/>
