@@ -1,14 +1,17 @@
+<!-- Header -->
+<div align="left">
+
+<br>
+
 # Carlos Hernández <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=10000&pause=1000&color=4700F7&multiline=true&width=222&lines=.+.+.+%E6%84%9B" alt="Typing SVG" /></a>
 
-<p align="center">
-  <b>Cybersecurity & IT Student | Networking | Linux | Ethical Hacking</b>
-</p>
+### Cybersecurity Student | Aeroespace Systems Builder
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=14,15,16,17,18&height=3&section=header&reversal=false" width="50%"/>
-</p>
 
-## About Me
+<details open>
+<summary><h2>About Me</h2></summary>
+<br>
+<br>
 
 <img align="right" width="200px" height="200px" alt="side_sticker" src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" />
 
