@@ -32,42 +32,36 @@ Disfruto aprendiendo mediante la creación, la experimentación y la resolución
 <summary><h2>Skills <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width=32px></h2></summary>
 <br>
   
-### Operating Systems
+### Languages
 
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
+![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
+
+### Systems
+
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge)
 
 ### Networking
 
-![TCP/IP](https://img.shields.io/badge/TCP/IP-0052CC?style=for-the-badge&logo=internetexplorer&logoColor=white)
-![UDP](https://img.shields.io/badge/UDP-0052CC?style=for-the-badge&logo=internetexplorer&logoColor=white)
-![DNS](https://img.shields.io/badge/DNS-0052CC?style=for-the-badge&logo=internetexplorer&logoColor=white)
-![DHCP](https://img.shields.io/badge/DHCP-0052CC?style=for-the-badge&logo=internetexplorer&logoColor=white)
-![SSH](https://img.shields.io/badge/SSH-000000?style=for-the-badge&logo=terminal&logoColor=white)
-![Structured Cabling](https://img.shields.io/badge/Structured_Cabling-0078D4?style=for-the-badge&logo=ethernet&logoColor=white)
+![Network Configuration](https://img.shields.io/badge/Network_Configuration-0052CC?style=for-the-badge&logo=cisco&logoColor=white)
+![Network Troubleshooting](https://img.shields.io/badge/Network_Troubleshooting-0052CC?style=for-the-badge)
+![Firewall](https://img.shields.io/badge/Firewall_(nftables)-333333?style=for-the-badge&logo=linux&logoColor=white)
+![SSH](https://img.shields.io/badge/SSH_Hardening-000000?style=for-the-badge&logo=gnubash&logoColor=white)
+![Structured Cabling](https://img.shields.io/badge/Structured_Cabling-0078D4?style=for-the-badge)
 
-### Cybersecurity
-
-![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)
-![OverTheWire](https://img.shields.io/badge/OverTheWire-000000?style=for-the-badge&logo=terminal&logoColor=white)
-![Linux Security](https://img.shields.io/badge/Linux_Security-FF872C?style=for-the-badge&logo=linux&logoColor=black)
-
-### Programming (Learning)
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Tools
+### Tools and Technologies
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
 ![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
 ![RDP](https://img.shields.io/badge/RDP-0078D4?style=for-the-badge&logo=windows&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Shell](https://img.shields.io/badge/Shell-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![Bitwarden](https://img.shields.io/badge/bitwarden-%23175DDC.svg?style=for-the-badge&logo=bitwarden&logoColor=white)
+![Obsidian](https://img.shields.io/badge/Obsidian-%23483699.svg?style=for-the-badge&logo=obsidian&logoColor=white)
 
 ### Hardware
 
