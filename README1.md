@@ -65,7 +65,7 @@ Disfruto aprendiendo mediante la creación, la experimentación y la resolución
 
 ### Hardware
 
-![PC Assembly](https://img.shields.io/badge/PC_Assembly-333333?style=for-the-badge&logo=raspberrypi&logoColor=white)
+![PC Assembly](https://img.shields.io/badge/PC_Assembly-333333?style=for-the-badge&logo=tools&logoColor=white)
 ![Troubleshooting](https://img.shields.io/badge/Hardware_Troubleshooting-333333?style=for-the-badge&logo=tools&logoColor=white)
 
 </div>
