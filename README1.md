@@ -87,6 +87,8 @@ Disfruto aprendiendo mediante la creación, la experimentación y la resolución
 Próximamente
 Mis proyectos de laboratorio, scripts y ejercicios estarán disponibles aquí
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://coolreadme.xyz/api/projects-gallery?user=RYZEKAR&repos=bandit-writeups%2CRYZEKAR&copy=%7B%22bandit-writeups%22%3A%22Writeups%20and%20documentation%20of%20my%20progress%20solving%20OverTheWire%20Bandit%20challenges.%22%2C%22RYZEKAR%22%3A%22Open%20repository%20on%20GitHub%22%7D&layout=spotlight&theme=dark"><img alt="Featured projects" src="https://coolreadme.xyz/api/projects-gallery?user=RYZEKAR&repos=bandit-writeups%2CRYZEKAR&copy=%7B%22bandit-writeups%22%3A%22Writeups%20and%20documentation%20of%20my%20progress%20solving%20OverTheWire%20Bandit%20challenges.%22%2C%22RYZEKAR%22%3A%22Open%20repository%20on%20GitHub%22%7D&layout=spotlight&theme=light"></picture>
+
 </div>
 
 <br><br><br><br><br>
