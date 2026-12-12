@@ -84,18 +84,12 @@ Disfruto aprendiendo mediante la creación, la experimentación y la resolución
 <summary><h2>Featured Projects</h2></summary>
 <br>
 
-Próximamente
-Mis proyectos de laboratorio, scripts y ejercicios estarán disponibles aquí
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://coolreadme.xyz/api/projects-gallery?user=RYZEKAR&repos=risezero%2Cbandit-writeups%2CRYZEKAR&copy=%7B%22risezero%22%3A%22Directorio%20de%20becas%20y%20cursos%20gratis%20de%20tecnolog%C3%ADa%2C%20comenzando%20por%20Rep%C3%BAblica%20Dominicana%22%2C%22bandit-writeups%22%3A%22Writeups%20and%20documentation%20of%20my%20progress%20solving%20OverTheWire%20Bandit%20challenges.%22%2C%22RYZEKAR%22%3A%22Open%20repository%20on%20GitHub%22%7D&layout=spotlight&theme=dark"><img alt="Featured projects" src="https://coolreadme.xyz/api/projects-gallery?user=RYZEKAR&repos=risezero%2Cbandit-writeups%2CRYZEKAR&copy=%7B%22risezero%22%3A%22Directorio%20de%20becas%20y%20cursos%20gratis%20de%20tecnolog%C3%ADa%2C%20comenzando%20por%20Rep%C3%BAblica%20Dominicana%22%2C%22bandit-writeups%22%3A%22Writeups%20and%20documentation%20of%20my%20progress%20solving%20OverTheWire%20Bandit%20challenges.%22%2C%22RYZEKAR%22%3A%22Open%20repository%20on%20GitHub%22%7D&layout=spotlight&theme=light"></picture> <img src="https://raw.githubusercontent.com/TanZng/TanZng/master/assets/hollor_knight3.gif" width="200"/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://coolreadme.xyz/api/projects-gallery?user=RYZEKAR&repos=bandit-writeups%2CRYZEKAR&copy=%7B%22bandit-writeups%22%3A%22Writeups%20and%20documentation%20of%20my%20progress%20solving%20OverTheWire%20Bandit%20challenges.%22%2C%22RYZEKAR%22%3A%22Open%20repository%20on%20GitHub%22%7D&layout=spotlight&theme=dark"><img alt="Featured projects" src="https://coolreadme.xyz/api/projects-gallery?user=RYZEKAR&repos=bandit-writeups%2CRYZEKAR&copy=%7B%22bandit-writeups%22%3A%22Writeups%20and%20documentation%20of%20my%20progress%20solving%20OverTheWire%20Bandit%20challenges.%22%2C%22RYZEKAR%22%3A%22Open%20repository%20on%20GitHub%22%7D&layout=spotlight&theme=light"></picture>
 
 </div>
 
-<br><br><br><br><br>
-
-<p align="center">  
-  <img src="https://raw.githubusercontent.com/TanZng/TanZng/master/assets/hollor_knight3.gif" width="200"/>
-</p>
+![typing intro](https://coolreadme.xyz/api/typing-card?user=RYZEKAR&lines=Cybersecurity+Student%7CAeroespace+Systems+Builder%7CBased+in+Dominican+Republic%7Cgithub.com%2FRYZEKAR&theme=dark)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Elanza-48/Elanza-48/main/resources/img/github-contribution-grid-snake.svg" alt="Snake animation" />
