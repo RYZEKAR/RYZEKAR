@@ -5,7 +5,7 @@
 
 # Carlos Hernández <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=10000&pause=1000&color=4700F7&multiline=true&width=222&lines=.+.+.+%E6%84%9B" alt="Typing SVG" /></a>
 
-### Cybersecurity Student | Aeroespace Systems Builder
+### Cybersecurity Student | Aerospace Systems Builder
 
 
 <details open>
@@ -15,11 +15,11 @@
 
 <img align="right" width="200px" height="200px" alt="side_sticker" src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" />
 
-Soy graduado en Soporte de Redes y Sistemas Informáticos de la República Dominicana y tengo un gran interés en ciberseguridad, redes, Linux e infraestructura de TI.
+> Feet on the terminal, eyes on space.
 
-Actualmente estoy ampliando mis habilidades mediante la práctica con TryHackMe, redes Cisco y estudios de ciberseguridad, a la vez que adquiero conocimientos prácticos en tecnologías como Docker, administración de Linux y redes.
+I'm **Carlos**, a network and systems technician from the Dominican Republic. I love building things, understanding how they work under the hood, and pushing them to their limits in my lab until they break and I have to make them stronger.
 
-Disfruto aprendiendo mediante la creación, la experimentación y la resolución de desafíos técnicos en entornos de laboratorio. Mi objetivo es iniciar mi carrera en TI y ciberseguridad, obteniendo experiencia real y continuando desarrollando habilidades avanzadas en seguridad e infraestructura.
+Right now I'm obsessed with **cybersecurity**: I code, automate, and secure Linux systems and networks. But I also love rockets, the universe, and everything that comes with them. That's why I'm preparing for liftoff into the **aerospace** world, where I want to discover and create many new things.
 
 <br>
 <br>
