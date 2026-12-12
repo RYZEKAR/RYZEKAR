@@ -91,6 +91,8 @@ Disfruto aprendiendo mediante la creación, la experimentación y la resolución
 
 ![typing intro](https://coolreadme.xyz/api/typing-card?user=RYZEKAR&lines=Cybersecurity+Student%7CAeroespace+Systems+Builder%7CBased+in+Dominican+Republic%7Cgithub.com%2FRYZEKAR&theme=dark)
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Elanza-48/Elanza-48/main/resources/img/github-contribution-grid-snake.svg" alt="Snake animation" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RYZEKAR/RYZEKAR/output/galaga-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RYZEKAR/RYZEKAR/output/galaga-contribution-graph.svg">
+  <img alt="galaga contribution graph" src="https://raw.githubusercontent.com/RYZEKAR/RYZEKAR/output/galaga-contribution-graph.svg">
+</picture>
